@@ -1,0 +1,4 @@
+{
+ "name":"mercatto-familia","private":true,"version":"0.9.2","engines":{"node":">=24"},
+ "scripts":{"start":"node local.cjs","test":"node teste.mjs","deploy":"node publicar.cjs"}
+}

@@ -1,0 +1,15 @@
+{
+  "name": "mercatto-familia",
+  "main": "worker.mjs",
+  "compatibility_date": "2025-05-01",
+  "assets": {
+    "directory": "./public"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "mercatto",
+      "database_id": "7a38bca9-2c91-4d38-8d16-daef9cb0f6fa"
+    }
+  ]
+}
